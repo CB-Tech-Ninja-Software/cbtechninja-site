@@ -193,3 +193,8 @@ body.theme-division{--bg:#0c1118;--surface:#151c27;--ink:#eef2f7;--ink-soft:#9aa
   body.theme-division{--bg:#f4f6f9;--surface:#fff;--ink:#101722;--ink-soft:#4b596b;--line:#dde3ec;--accent:#334a68;--on-accent:#fff;--accent-ink:#334a68;--accent-edge:#334a68;--band:#17212f}
 }
 @media (max-width:640px){.hero.hero2{padding:52px 0 40px}.hero-stats strong{font-size:1.25rem}}
+/* ---- Build log teaser ---- */
+.teaser{border-top:1px solid var(--line);border-bottom:1px solid var(--line);background:linear-gradient(160deg,color-mix(in srgb,var(--accent) 12%,var(--bg)),var(--bg) 70%)}
+.buildlog{list-style:none;margin:0 0 1em;padding:0;border-left:2px solid var(--accent)}
+.buildlog li{padding:6px 0 6px 18px;color:var(--ink);font-weight:500}
+.buildlog li::before{content:"· ";color:var(--accent-ink);font-weight:800}
