@@ -21,6 +21,7 @@
     --accent:#c9a227;--on-accent:#1a1812;--accent-ink:#7a5c00;--accent-edge:#8a6d00;--soft-pct:16%;
     --band:#0b0b0d;
   }
+  .brand span{color:var(--co-gold-ink)}
 }
 /* ---- per-app themes: tokens only ---- */
 body.theme-jbudget{--bg:#090D16;--surface:#131B2E;--ink:#F1F5F9;--ink-soft:#94A3B8;--line:#1E293B;
